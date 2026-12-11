@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         greentwt
-// @version      1.0
+// @version      1.1
 // @description  make things green
 // @author       kate-x3
 // @license      The Unlicense
@@ -48,9 +48,9 @@
            UNREAD NOTIFICATION HIGHLIGHT
         ============================== */
 
-        /* Unread notifications */
-        [role="link"].group\/entry.before\:opacity-100::before {
-            background-color: rgba(0, 186, 124, 0.16) !important;
+        /* UNREAD NOTIFICATION HIGHLIGHT */
+        [class~="group/entry"][class~="before:opacity-100"]::before {
+            background-color: rgba(0, 186, 124, 0.18) !important;
             opacity: 1 !important;
         }
     `);
