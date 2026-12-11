@@ -1,4 +1,4 @@
-<h1>greentwt <img src="greentwt.png" width="16" height="16"></h1>
+<h1>greentwt <img src="Favicon.png" width="16" height="16"></h1>
 <p>Twitter has a built in green theme, but it does not make everything green. This script makes everything green themed that the built in theme does not. This script assumes the built in green theme is enabled. Find it in the appearance settings.</p>
 <h3>This script uses Tampermonkey. Install it via the the extension store for your browser then proceed to the script installation process.</h3>
 <ol>
