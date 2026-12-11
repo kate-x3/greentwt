@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         greentwt
-// @version      0.4
+// @version      1.0
 // @description  make things green
 // @author       kate-x3
 // @license      The Unlicense
 // @updateURL    https://github.com/kate-x3/greentwt/greentwt.user.js
 // @downloadURL  https://github.com/kate-x3/greentwt/greentwt.user.js
-// @icon         https://github.com/kate-x3/greentwt/Favicon.png
+// @icon         https://raw.githubusercontent.com/kate-x3/greentwt/refs/heads/main/Favicon.png
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-start
