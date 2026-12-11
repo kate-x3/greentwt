@@ -1,7 +1,7 @@
 
 // ==UserScript==
 // @name         greentwt
-// @version      0.2
+// @version      0.3
 // @description  make things green
 // @author       kate-x3
 // @license      The Unlicense
