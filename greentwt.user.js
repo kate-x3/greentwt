@@ -1,7 +1,6 @@
-
 // ==UserScript==
 // @name         greentwt
-// @version      0.3
+// @version      0.4
 // @description  make things green
 // @author       kate-x3
 // @license      The Unlicense
@@ -45,6 +44,15 @@
             color: #00BA7C !important;
         }
 
+        /* ==============================
+           UNREAD NOTIFICATION HIGHLIGHT
+        ============================== */
+
+        /* Unread notifications */
+        [role="link"].group\/entry.before\:opacity-100::before {
+            background-color: rgba(0, 186, 124, 0.16) !important;
+            opacity: 1 !important;
+        }
     `);
 
     /* ==============================
